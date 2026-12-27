@@ -25,4 +25,4 @@ The source code is in [crewbot](https://github.com/calydra-fun/crewbot).
 
 - [App](https://dapp.calydra.fun)
 - [Docs](https://docs.calydra.fun)
-- [Website](https://preview.calydra.fun)
+- [Website](https://calydra.fun)
